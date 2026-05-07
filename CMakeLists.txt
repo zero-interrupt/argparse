@@ -97,4 +97,6 @@ if(ARGPARSE_INSTALL)
   )
 endif()
 
-include(CPack)
+if(PROJECT_IS_TOP_LEVEL AND ARGPARSE_INSTALL)
+  include(CPack)
+endif()
